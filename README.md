@@ -197,3 +197,10 @@ mono `s16le` audio from a local proxy into the player. It includes
 stop-and-flush, error handling and a drain notification. The API key stays
 in the proxy environment. A fixture mode lets you try the same streaming
 path without an API key.
+
+## Other ecosystems
+
+Need the same low-latency PCM player outside Flutter?
+
+- **React Native / Expo**: [`audio-stream-player-rn`](https://www.npmjs.com/package/audio-stream-player-rn) ([GitHub](https://github.com/adrianczuczka/audio-stream-player-rn))
+- **Kotlin Multiplatform**: [`audio-stream-player-kmp`](https://central.sonatype.com/artifact/com.adrianczuczka/audio-stream-player) ([GitHub](https://github.com/adrianczuczka/audio-stream-player-kmp))
