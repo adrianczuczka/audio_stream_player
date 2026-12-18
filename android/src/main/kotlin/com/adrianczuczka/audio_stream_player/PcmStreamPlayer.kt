@@ -36,7 +36,7 @@ class PcmStreamPlayer(
 
     private val queue = LinkedBlockingQueue<Any>()
     private val queuedBytes = AtomicLong(0)
-    private val lock = Object()
+    private val lock = Any()
 
     private val writer: Thread
 
